@@ -1,8 +1,12 @@
- <p align="center">
-  <img src="./assets/nusa-sec-logo.webp" alt="NUSA.SEC — Nusa Security Chronicle" width="100%" />
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/nusa-sec/.github/main/NUSA_SEC_OFFICIAL_LOGO_MASTER.png"
+    alt="NUSA.SEC Official Logo"
+    width="100%"
+  />
 </p>
 
-<div align="center">
 
 ### CYBERSECURITY RESEARCH · THREAT INTELLIGENCE · SECURITY ENGINEERING
 
